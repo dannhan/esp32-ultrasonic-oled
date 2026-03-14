@@ -12,10 +12,6 @@ const int buzzerPin = 26;
 #define SOUND_SPEED 0.034
 #define CM_TO_INCH 0.39701
 
-const int freq = 10000;
-const int ledChannel = 0;
-const int resolution = 8;
-
 unsigned int ms = 0;
 
 long duration;
